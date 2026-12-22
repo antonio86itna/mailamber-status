@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.63%",
-    "time": 1019,
-    "timeDay": 686,
-    "timeWeek": 946,
-    "timeMonth": 933,
-    "timeYear": 1019,
+    "time": 1016,
+    "timeDay": 728,
+    "timeWeek": 942,
+    "timeMonth": 929,
+    "timeYear": 1016,
     "dailyMinutesDown": {
       "2026-10-05": 555
     }
@@ -30,11 +30,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 574,
-    "timeDay": 368,
-    "timeWeek": 441,
-    "timeMonth": 430,
-    "timeYear": 574,
+    "time": 572,
+    "timeDay": 307,
+    "timeWeek": 437,
+    "timeMonth": 428,
+    "timeYear": 572,
     "dailyMinutesDown": {}
   },
   {
@@ -48,11 +48,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.63%",
-    "time": 563,
-    "timeDay": 512,
-    "timeWeek": 406,
-    "timeMonth": 385,
-    "timeYear": 563,
+    "time": 560,
+    "timeDay": 282,
+    "timeWeek": 405,
+    "timeMonth": 383,
+    "timeYear": 560,
     "dailyMinutesDown": {
       "2026-10-05": 554
     }
@@ -63,16 +63,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/mailamber.app.ico",
     "slug": "portale-account-account-portal",
     "status": "up",
-    "uptime": "99.63%",
+    "uptime": "99.64%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.63%",
-    "time": 1308,
-    "timeDay": 841,
-    "timeWeek": 1136,
-    "timeMonth": 1129,
-    "timeYear": 1308,
+    "uptimeYear": "99.64%",
+    "time": 1303,
+    "timeDay": 852,
+    "timeWeek": 1133,
+    "timeMonth": 1123,
+    "timeYear": 1303,
     "dailyMinutesDown": {
       "2026-10-05": 554
     }
